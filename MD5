@@ -1,0 +1,12 @@
+28bc98cd080a1a78e84104d37c795508 *DESCRIPTION
+f60df3d4bb7e3a05dc73af89ad4fdd6b *NAMESPACE
+4d1f73c1a2f298f5c110e647b9e65210 *R/EWMA.R
+3c9b0c5d503e9fa9cd38bff64803f03d *R/PerformanceMeasures.R
+e00454e7fb0a336d300c2a7d107c71f2 *R/WeightCraft-package.R
+aea182af3c6757ef66850eae11a14e15 *R/solve_cwls.R
+1689d87b4a237332501f8d274973726e *R/solve_mean_variance.R
+00eaf5e87a3daad9fc8f060fbc191f80 *man/EWMA.Rd
+c86b8167462004179109298ffa617fe9 *man/PerformanceMeasures.Rd
+aca7cd92ed9d7f283aaa84d98e89b00d *man/WeightCraft.Rd
+6b335780196c84b60c58a3927acd0429 *man/solve_cwls.Rd
+da4459a4dca105225aa18f621c67aa4b *man/solve_mean_variance.Rd
